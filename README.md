@@ -1,6 +1,6 @@
 # MauiAppMeuCombustivel
 
-Aplicativo desenvolvido em **.NET MAUI** para a disciplina de Desenvolvimento Mobile da FATEC Jahu. O App resolve o clássico problema do "Etanol ou Gasolina?", comparando os preços informados pelo usuário e indicando qual combustível é mais vantajoso para abastecer.
+Aplicativo desenvolvido em **.NET MAUI** para a disciplina de Programação para Dispositivos Móveis II da FATEC Jahu. O App resolve o clássico problema do "Etanol ou Gasolina?", comparando os preços informados pelo usuário e indicando qual combustível é mais vantajoso para abastecer.
 
 ## Funcionamento do App
 
